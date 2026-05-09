@@ -1,0 +1,258 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Tara Emad</title>
+    <script src="https://cdn.tailwindcss.com" defer></script>
+    <script src="tailwind-config.js" defer></script>
+    <script src="main.js" defer></script>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body class="bg-gray-50 text-gray-800">
+    <!-- Navigation -->
+    <nav class="fixed w-full z-50 glass-effect border-b border-gray-200">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="flex justify-between h-16 items-center">
+          <!-- Logo -->
+          <div class="text-2xl font-bold text-primary">تارا عماد</div>
+
+          <!-- Desktop Links (تختفي في الشاشات الصغيرة) -->
+          <div class="hidden md:flex space-x-reverse space-x-8">
+            <a href="#hero" class="hover:text-secondary transition">الرئيسية</a>
+            <a href="#services" class="hover:text-secondary transition"
+              >خدماتنا</a
+            >
+            <a href="#about" class="hover:text-secondary transition">من نحن</a>
+            <a href="#contact" class="hover:text-secondary transition"
+              >اتصل بنا</a
+            >
+          </div>
+
+          <!-- Mobile Menu Button (يظهر في الشاشات الصغيرة فقط) -->
+          <div class="md:hidden flex items-center">
+            <button
+              id="menu-btn"
+              class="outline-none flex flex-col justify-center items-center w-8 h-8 space-y-1.5"
+            >
+              <!-- رسم المنيو بدون أيكونات -->
+              <span class="block w-6 h-0.5 bg-primary"></span>
+              <span class="block w-6 h-0.5 bg-primary"></span>
+              <span class="block w-6 h-0.5 bg-primary"></span>
+            </button>
+          </div>
+        </div>
+      </div>
+
+      <!-- Mobile Menu Content (مخفي افتراضياً) -->
+      <div
+        id="mobile-menu"
+        class="hidden md:hidden bg-white border-b border-gray-200 w-full"
+      >
+        <div class="flex flex-col items-center space-y-4 py-6">
+          <a href="#hero" class="mobile-link text-lg hover:text-secondary"
+            >الرئيسية</a
+          >
+          <a href="#services" class="mobile-link text-lg hover:text-secondary"
+            >خدماتنا</a
+          >
+          <a href="#about" class="mobile-link text-lg hover:text-secondary"
+            >من نحن</a
+          >
+          <a href="#contact" class="mobile-link text-lg hover:text-secondary"
+            >اتصل بنا</a
+          >
+        </div>
+      </div>
+    </nav>
+
+    <!-- 1. Hero Section -->
+    <section
+      id="hero"
+      class="pt-32 pb-20 md:pt-48 md:pb-32 bg-gradient-to-l from-gray-100 to-white"
+    >
+      <div
+        class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex flex-col md:flex-row items-center"
+      >
+        <div class="md:w-1/2 text-right">
+          <h1
+            class="text-4xl md:text-6xl font-bold text-primary mb-6 leading-tight"
+          >
+            ارتقِ بوعيك المالي <br />
+            <span class="text-secondary">واستراتيجياتك التسويقية</span>
+          </h1>
+          <p class="text-lg text-gray-600 mb-8 max-w-lg">
+            نقدم لك حلولاً مبتكرة تجمع بين الخبرة العميقة والرؤية العصرية لتحقيق
+            أهدافك المهنية والمالية.
+          </p>
+          <a
+            href="#contact"
+            class="bg-secondary text-white px-8 py-3 rounded-lg font-bold hover:bg-opacity-90 transition transform hover:-translate-y-1 inline-block"
+          >
+            ابدأ الآن
+          </a>
+        </div>
+        <div class="md:w-1/2 mt-12 md:mt-0 flex justify-center">
+          <div
+            class="w-64 h-64 md:w-80 md:h-80 bg-gray-300 rounded-2xl shadow-2xl relative overflow-hidden"
+          >
+            <!-- Placeholder Image -->
+            <div
+              class="absolute inset-0 flex items-center justify-center text-gray-500 italic"
+            >
+              <img
+                src="assets/unnamed.png"
+                alt="image not found"
+                loading="lazy"
+              />
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 2. Services Section -->
+    <section id="services" class="py-20 bg-white">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="text-center mb-16">
+          <h2 class="text-3xl font-bold text-primary">خدماتنا المهنية</h2>
+          <div class="w-20 h-1 bg-secondary mx-auto mt-4"></div>
+        </div>
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+          <!-- Card 1 -->
+          <div
+            class="p-8 border border-gray-100 rounded-xl shadow-sm hover:shadow-xl transition-all duration-300 transform hover:-translate-y-2 text-center bg-gray-50"
+          >
+            <div
+              class="w-16 h-16 bg-primary text-secondary rounded-full flex items-center justify-center mx-auto mb-6 text-2xl"
+            >
+              💰
+            </div>
+            <h3 class="text-xl font-bold mb-4">استشارات مالية</h3>
+            <p class="text-gray-600">
+              تحليل مالي دقيق وتخطيط ذكي لإدارة ثروتك وتنمية استثماراتك.
+            </p>
+          </div>
+          <!-- Card 2 -->
+          <div
+            class="p-8 border border-gray-100 rounded-xl shadow-sm hover:shadow-xl transition-all duration-300 transform hover:-translate-y-2 text-center bg-gray-50"
+          >
+            <div
+              class="w-16 h-16 bg-primary text-secondary rounded-full flex items-center justify-center mx-auto mb-6 text-2xl"
+            >
+              📱
+            </div>
+            <h3 class="text-xl font-bold mb-4">استراتيجيات التواصل</h3>
+            <p class="text-gray-600">
+              بناء حضور رقمي قوي وخلق استراتيجيات تسويقية تستهدف جمهورك بدقة.
+            </p>
+          </div>
+          <!-- Card 3 -->
+          <div
+            class="p-8 border border-gray-100 rounded-xl shadow-sm hover:shadow-xl transition-all duration-300 transform hover:-translate-y-2 text-center bg-gray-50"
+          >
+            <div
+              class="w-16 h-16 bg-primary text-secondary rounded-full flex items-center justify-center mx-auto mb-6 text-2xl"
+            >
+              🎓
+            </div>
+            <h3 class="text-xl font-bold mb-4">ورش عمل تعليمية</h3>
+            <p class="text-gray-600">
+              برامج تدريبية مكثفة لنقل الخبرة العملية وتطوير مهارات فريق عملك.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 3. About Section -->
+    <section id="about" class="py-20 bg-gray-50">
+      <div
+        class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex flex-col md:flex-row gap-16 items-center"
+      >
+        <div class="md:w-1/2">
+          <h2 class="text-3xl font-bold text-primary mb-6">
+            خبرة تضعك في المقدمة
+          </h2>
+          <p class="text-gray-600 leading-relaxed mb-8">
+            نحن نؤمن أن النجاح المالي ليس وليد الصدفة، بل نتيجة تخطيط استراتيجي
+            محكم. من خلال خبرتنا في التوعية المالية والتخطيط، نساعد الأفراد
+            والشركات على الابتكار والالتزام بمعايير الاحترافية العالمية.
+          </p>
+          <div class="grid grid-cols-3 gap-4">
+            <div class="text-center">
+              <div class="text-secondary font-bold text-lg">الاحترافية</div>
+            </div>
+            <div class="text-center border-r border-gray-300">
+              <div class="text-secondary font-bold text-lg">الالتزام</div>
+            </div>
+            <div class="text-center border-r border-gray-300">
+              <div class="text-secondary font-bold text-lg">الابتكار</div>
+            </div>
+          </div>
+        </div>
+        <div class="md:w-1/2 grid grid-cols-1 sm:grid-cols-2 gap-4 w-full">
+          <div
+            class="h-48 bg-primary rounded-lg flex items-center justify-center text-4xl"
+          >
+            ⌛
+          </div>
+          <!-- الـ mt-8 ستظهر فقط في الشاشات الكبيرة لتعطي شكل التدرج، وفي الصغير نلغيها أو نقللها -->
+          <div
+            class="h-48 bg-secondary rounded-lg md:mt-8 flex items-center justify-center text-4xl"
+          >
+            💯
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 4. Contact Section -->
+    <section id="contact" class="py-20 bg-white">
+      <div class="max-w-4xl mx-auto px-4">
+        <div class="text-center mb-12">
+          <h2 class="text-3xl font-bold text-primary">تواصل معنا</h2>
+          <p class="text-gray-500 mt-2">
+            سواء كنت بحاجة لاستشارة أو لديك استفسار، نحن هنا للمساعدة
+          </p>
+        </div>
+        <form class="space-y-6">
+          <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+            <input
+              type="text"
+              placeholder="الاسم"
+              class="w-full p-4 border border-gray-200 rounded-lg focus:outline-none focus:border-secondary"
+            />
+            <input
+              type="email"
+              placeholder="البريد الإلكتروني"
+              class="w-full p-4 border border-gray-200 rounded-lg focus:outline-none focus:border-secondary"
+            />
+          </div>
+          <textarea
+            rows="5"
+            placeholder="رسالتك"
+            class="w-full p-4 border border-gray-200 rounded-lg focus:outline-none focus:border-secondary"
+          ></textarea>
+          <button
+            class="w-full bg-primary text-white py-4 rounded-lg font-bold hover:bg-opacity-95 transition"
+          >
+            إرسال الرسالة
+          </button>
+        </form>
+      </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-primary text-white py-12">
+      <div class="max-w-7xl mx-auto px-4 text-center">
+        <div class="flex justify-center space-x-reverse space-x-6 mb-8">
+          <a href="#" class="hover:text-secondary transition">LinkedIn</a>
+          <a href="#" class="hover:text-secondary transition">Instagram</a>
+          <a href="#" class="hover:text-secondary transition">Facebook</a>
+        </div>
+        <p class="text-gray-400">© 2026 yossef tamer جميع الحقوق محفوظة.</p>
+      </div>
+    </footer>
+  </body>
+</html>
